@@ -1,0 +1,7 @@
+month,department,line,type,budget,actual
+2026-01,Sales,Product sales,Revenue,1000,1050
+2026-01,Operations,Cost of goods sold,Expense,550,570
+2026-01,Marketing,Campaigns,Expense,120,95
+2026-02,Sales,Product sales,Revenue,1100,
+2026-02,Operations,Cost of goods sold,Expense,600,
+2026-02,Marketing,Campaigns,Expense,120,

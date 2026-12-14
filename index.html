@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Budget vs Actual · Live template</title>
+  <meta name="description" content="Interactive budget vs actual (FP&A) dashboard: variances by month, department and line, with a full-year outlook. Upload your own CSV.">
+  <script>
+    try { var t = localStorage.getItem("theme"); } catch (e) {}
+    document.documentElement.dataset.theme = t || (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23257de0'/%3E%3Cpath d='M9 22V14M16 22V9M23 22v-6' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/kit.css">
+  <style>
+    .filters { display: flex; gap: 12px 18px; flex-wrap: wrap; align-items: end; }
+    .filters label.field select { min-width: 190px; }
+    .heat-wrap { overflow-x: auto; }
+    table.heat th, table.heat td { padding: 6px 6px; }
+    table.heat td.cell { border-radius: 4px; border: 2px solid var(--surface); font-variant-numeric: tabular-nums; }
+    .legend-row { display: flex; align-items: center; gap: 12px; font-size: 12px; color: var(--ink-2); margin-top: 10px; flex-wrap: wrap; }
+    .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+    .more { margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div>
+        <div class="eyebrow"><span class="dot"></span>Live template · Budget vs actual</div>
+        <h1>Where are we against budget, and why?</h1>
+        <p class="lead">Variances by month, department and line, with a full-year outlook, from one CSV file.
+          Upload your own file to see your numbers. It stays in your browser.</p>
+      </div>
+      <div class="actions">
+        <button class="btn primary" id="upload" type="button"></button>
+        <a class="btn" id="template" href="data/template.csv" download></a>
+        <a class="btn icon" id="repo" href="https://github.com/AliNegmm/budget-vs-actual" aria-label="Source code on GitHub"></a>
+        <button class="btn icon" id="theme" type="button"></button>
+      </div>
+    </header>
+
+    <div class="notice" id="notice"></div>
+
+    <section class="panel" style="margin-bottom:16px">
+      <div class="filters">
+        <label class="field">Department<select id="dept"></select></label>
+        <label class="field">Through month<select id="month"></select></label>
+        <div class="field" style="display:grid;gap:4px;font-size:12.5px;color:var(--ink-2)">Period<div id="mode"></div></div>
+      </div>
+    </section>
+
+    <section class="kpis" id="kpis" aria-live="polite"></section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div><h2 id="monthly-title">Budget vs actual by month</h2><p class="note">Bars are actuals, the dashed line is the budget. Months without actuals show the budget only.</p></div>
+        <div id="metric"></div>
+      </div>
+      <div class="chart"><canvas id="c-month" role="img" aria-label="Budget and actual by month"></canvas></div>
+    </section>
+
+    <div class="cols-2" style="margin-top:16px">
+      <section class="panel">
+        <div class="panel-head"><div><h2 id="impact-title">Effect on profit</h2><p class="note" id="impact-note"></p></div></div>
+        <div class="chart"><canvas id="c-impact" role="img" aria-label="Effect on profit by group"></canvas></div>
+      </section>
+      <section class="panel">
+        <div class="panel-head"><div><h2>Where the year is heading</h2><p class="note" id="outlook-note"></p></div></div>
+        <div class="chart"><canvas id="c-outlook" role="img" aria-label="Cumulative profit: budget, actual and outlook"></canvas></div>
+      </section>
+    </div>
+
+    <section class="panel" style="margin-top:16px">
+      <div class="panel-head"><div><h2 id="heat-title">Month by month</h2><p class="note">Effect on profit as a share of budget. Blue is better than budget, red is worse.</p></div></div>
+      <div class="heat-wrap" id="heat"></div>
+      <div class="legend-row" id="heat-legend"></div>
+    </section>
+
+    <section class="panel" style="margin-top:16px">
+      <div class="panel-head"><div><h2>Biggest variances</h2><p class="note" id="lines-note"></p></div></div>
+      <div id="lines"></div>
+      <button class="btn more" id="more" type="button">Show all lines</button>
+      <details class="method">
+        <summary>How it works</summary>
+        <ul>
+          <li><b>Variance</b> = actual − budget. <b>Effect on profit</b> is the variance for revenue lines and minus the variance for expense lines, so a positive number is always good news.</li>
+          <li>Budgets are only compared with actuals for months that have an actual.</li>
+          <li><b>Full-year outlook</b> = actuals so far + budget for the remaining months.</li>
+          <li><b>Pattern</b>: "Mostly Feb" means one month explains over half of the variance (often timing); "Over budget in 8 of 11 months" means it keeps happening.</li>
+          <li>Your file needs the columns <span class="kbd">month, department, line, type, budget, actual</span>. Type is Revenue or Expense; leave actual empty for future months.</li>
+        </ul>
+      </details>
+    </section>
+
+    <footer class="foot">
+      <span id="source"></span>
+      <span>Built by <a href="https://github.com/AliNegmm">Ali Negm</a> · <a href="https://github.com/AliNegmm/budget-vs-actual">Source code</a></span>
+    </footer>
+  </div>
+
+  <script src="assets/vendor/chart.umd.min.js"></script>
+  <script src="assets/kit.js"></script>
+  <script src="assets/bva.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

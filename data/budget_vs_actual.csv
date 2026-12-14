@@ -1,0 +1,229 @@
+month,department,line,type,budget,actual
+2026-01,Sales,Store sales,Revenue,19320.0,19359.8
+2026-01,Sales,Online sales,Revenue,5704.0,5969.6
+2026-01,Sales,Wholesale,Revenue,4300.0,3874.8
+2026-01,Operations,Cost of goods sold,Expense,16421.4,16476.1
+2026-01,Operations,Logistics,Expense,1334.0,1349.2
+2026-01,Operations,Rent & utilities,Expense,2100,2109.0
+2026-01,Operations,Salaries,Expense,2600,2573.3
+2026-01,Marketing,Campaigns,Expense,900,928.4
+2026-01,Marketing,Agency fees,Expense,380,383.0
+2026-01,Marketing,Salaries,Expense,640,632.1
+2026-01,Technology,Software & cloud,Expense,520,599.4
+2026-01,Technology,Equipment,Expense,900,750.4
+2026-01,Technology,Salaries,Expense,980,990.1
+2026-01,People,Recruitment,Expense,210,205.8
+2026-01,People,Training,Expense,150,135.9
+2026-01,People,Salaries,Expense,420,425.8
+2026-01,Finance & Admin,Professional fees,Expense,300,317.0
+2026-01,Finance & Admin,Office & admin,Expense,340,356.1
+2026-01,Finance & Admin,Salaries,Expense,560,550.2
+2026-02,Sales,Store sales,Revenue,22952.2,22866.2
+2026-02,Sales,Online sales,Revenue,6776.4,6976.6
+2026-02,Sales,Wholesale,Revenue,4351.6,4050.3
+2026-02,Operations,Cost of goods sold,Expense,19084.9,19185.7
+2026-02,Operations,Logistics,Expense,1584.8,1608.2
+2026-02,Operations,Rent & utilities,Expense,2100,2148.0
+2026-02,Operations,Salaries,Expense,2600,2592.5
+2026-02,Marketing,Campaigns,Expense,900,2393.6
+2026-02,Marketing,Agency fees,Expense,380,337.2
+2026-02,Marketing,Salaries,Expense,640,637.5
+2026-02,Technology,Software & cloud,Expense,520,602.6
+2026-02,Technology,Equipment,Expense,260,251.1
+2026-02,Technology,Salaries,Expense,980,1000.7
+2026-02,People,Recruitment,Expense,210,217.3
+2026-02,People,Training,Expense,150,146.5
+2026-02,People,Salaries,Expense,420,424.7
+2026-02,Finance & Admin,Professional fees,Expense,300,286.9
+2026-02,Finance & Admin,Office & admin,Expense,340,337.3
+2026-02,Finance & Admin,Salaries,Expense,560,559.4
+2026-03,Sales,Store sales,Revenue,24729.6,24245.9
+2026-03,Sales,Online sales,Revenue,7301.1,7553.5
+2026-03,Sales,Wholesale,Revenue,4403.2,4207.1
+2026-03,Operations,Cost of goods sold,Expense,20403.0,20440.0
+2026-03,Operations,Logistics,Expense,1707.5,1673.1
+2026-03,Operations,Rent & utilities,Expense,2100,2087.3
+2026-03,Operations,Salaries,Expense,2600,2623.0
+2026-03,Marketing,Campaigns,Expense,2400,614.3
+2026-03,Marketing,Agency fees,Expense,380,380.0
+2026-03,Marketing,Salaries,Expense,640,631.3
+2026-03,Technology,Software & cloud,Expense,520,562.9
+2026-03,Technology,Equipment,Expense,260,261.6
+2026-03,Technology,Salaries,Expense,980,989.4
+2026-03,People,Recruitment,Expense,210,232.0
+2026-03,People,Training,Expense,150,146.0
+2026-03,People,Salaries,Expense,420,417.9
+2026-03,Finance & Admin,Professional fees,Expense,950,1000.9
+2026-03,Finance & Admin,Office & admin,Expense,340,339.7
+2026-03,Finance & Admin,Salaries,Expense,560,560.5
+2026-04,Sales,Store sales,Revenue,20668.2,20569.4
+2026-04,Sales,Online sales,Revenue,6102.0,6698.4
+2026-04,Sales,Wholesale,Revenue,4454.8,4560.0
+2026-04,Operations,Cost of goods sold,Expense,17486.0,18046.1
+2026-04,Operations,Logistics,Expense,1427.1,1617.0
+2026-04,Operations,Rent & utilities,Expense,2100,2083.0
+2026-04,Operations,Salaries,Expense,2600,2579.6
+2026-04,Marketing,Campaigns,Expense,900,929.6
+2026-04,Marketing,Agency fees,Expense,380,380.9
+2026-04,Marketing,Salaries,Expense,640,646.8
+2026-04,Technology,Software & cloud,Expense,520,586.5
+2026-04,Technology,Equipment,Expense,900,775.5
+2026-04,Technology,Salaries,Expense,980,993.0
+2026-04,People,Recruitment,Expense,210,249.9
+2026-04,People,Training,Expense,150,121.3
+2026-04,People,Salaries,Expense,420,414.8
+2026-04,Finance & Admin,Professional fees,Expense,300,295.7
+2026-04,Finance & Admin,Office & admin,Expense,340,334.4
+2026-04,Finance & Admin,Salaries,Expense,560,555.8
+2026-05,Sales,Store sales,Revenue,20467.4,20307.0
+2026-05,Sales,Online sales,Revenue,6042.8,6367.8
+2026-05,Sales,Wholesale,Revenue,4506.4,4042.4
+2026-05,Operations,Cost of goods sold,Expense,17369.3,17402.9
+2026-05,Operations,Logistics,Expense,1413.2,1586.5
+2026-05,Operations,Rent & utilities,Expense,2100,2107.2
+2026-05,Operations,Salaries,Expense,2600,2599.2
+2026-05,Marketing,Campaigns,Expense,900,957.3
+2026-05,Marketing,Agency fees,Expense,380,371.4
+2026-05,Marketing,Salaries,Expense,640,632.8
+2026-05,Technology,Software & cloud,Expense,520,581.9
+2026-05,Technology,Equipment,Expense,260,264.1
+2026-05,Technology,Salaries,Expense,980,967.7
+2026-05,People,Recruitment,Expense,210,222.1
+2026-05,People,Training,Expense,150,134.2
+2026-05,People,Salaries,Expense,420,424.8
+2026-05,Finance & Admin,Professional fees,Expense,300,277.6
+2026-05,Finance & Admin,Office & admin,Expense,340,338.2
+2026-05,Finance & Admin,Salaries,Expense,560,562.5
+2026-06,Sales,Store sales,Revenue,20034.0,17600.1
+2026-06,Sales,Online sales,Revenue,5914.8,6650.3
+2026-06,Sales,Wholesale,Revenue,4558.0,4321.4
+2026-06,Operations,Cost of goods sold,Expense,17083.8,15996.7
+2026-06,Operations,Logistics,Expense,1383.3,1641.2
+2026-06,Operations,Rent & utilities,Expense,2100,2126.2
+2026-06,Operations,Salaries,Expense,2600,2623.0
+2026-06,Marketing,Campaigns,Expense,900,957.5
+2026-06,Marketing,Agency fees,Expense,380,366.6
+2026-06,Marketing,Salaries,Expense,640,624.1
+2026-06,Technology,Software & cloud,Expense,520,616.9
+2026-06,Technology,Equipment,Expense,260,284.5
+2026-06,Technology,Salaries,Expense,980,986.1
+2026-06,People,Recruitment,Expense,210,216.5
+2026-06,People,Training,Expense,150,135.5
+2026-06,People,Salaries,Expense,420,419.5
+2026-06,Finance & Admin,Professional fees,Expense,300,314.0
+2026-06,Finance & Admin,Office & admin,Expense,340,358.5
+2026-06,Finance & Admin,Salaries,Expense,560,565.3
+2026-07,Sales,Store sales,Revenue,20711.0,18294.3
+2026-07,Sales,Online sales,Revenue,6114.7,6816.2
+2026-07,Sales,Wholesale,Revenue,4609.6,4614.3
+2026-07,Operations,Cost of goods sold,Expense,17603.8,16794.8
+2026-07,Operations,Logistics,Expense,1430.0,1564.1
+2026-07,Operations,Rent & utilities,Expense,2100,2159.4
+2026-07,Operations,Salaries,Expense,2600,2640.0
+2026-07,Marketing,Campaigns,Expense,900,975.2
+2026-07,Marketing,Agency fees,Expense,380,380.2
+2026-07,Marketing,Salaries,Expense,640,648.9
+2026-07,Technology,Software & cloud,Expense,520,603.7
+2026-07,Technology,Equipment,Expense,900,717.4
+2026-07,Technology,Salaries,Expense,980,983.1
+2026-07,People,Recruitment,Expense,210,68.9
+2026-07,People,Training,Expense,150,140.3
+2026-07,People,Salaries,Expense,420,423.0
+2026-07,Finance & Admin,Professional fees,Expense,300,282.2
+2026-07,Finance & Admin,Office & admin,Expense,340,328.4
+2026-07,Finance & Admin,Salaries,Expense,560,566.2
+2026-08,Sales,Store sales,Revenue,21398.2,19119.6
+2026-08,Sales,Online sales,Revenue,6317.6,7023.8
+2026-08,Sales,Wholesale,Revenue,4661.2,4537.9
+2026-08,Operations,Cost of goods sold,Expense,18131.1,17374.0
+2026-08,Operations,Logistics,Expense,1477.5,1728.6
+2026-08,Operations,Rent & utilities,Expense,2100,2227.1
+2026-08,Operations,Salaries,Expense,2600,2586.2
+2026-08,Marketing,Campaigns,Expense,900,938.0
+2026-08,Marketing,Agency fees,Expense,380,379.9
+2026-08,Marketing,Salaries,Expense,640,632.7
+2026-08,Technology,Software & cloud,Expense,520,566.3
+2026-08,Technology,Equipment,Expense,260,266.0
+2026-08,Technology,Salaries,Expense,980,968.5
+2026-08,People,Recruitment,Expense,210,72.2
+2026-08,People,Training,Expense,150,145.4
+2026-08,People,Salaries,Expense,420,421.8
+2026-08,Finance & Admin,Professional fees,Expense,300,286.4
+2026-08,Finance & Admin,Office & admin,Expense,340,340.8
+2026-08,Finance & Admin,Salaries,Expense,560,560.9
+2026-09,Sales,Store sales,Revenue,23476.3,23884.2
+2026-09,Sales,Online sales,Revenue,6931.1,8006.3
+2026-09,Sales,Wholesale,Revenue,4712.8,4919.1
+2026-09,Operations,Cost of goods sold,Expense,19667.3,20858.3
+2026-09,Operations,Logistics,Expense,1621.0,1809.6
+2026-09,Operations,Rent & utilities,Expense,2100,2213.8
+2026-09,Operations,Salaries,Expense,2600,2630.7
+2026-09,Marketing,Campaigns,Expense,900,955.5
+2026-09,Marketing,Agency fees,Expense,380,375.4
+2026-09,Marketing,Salaries,Expense,640,644.8
+2026-09,Technology,Software & cloud,Expense,520,599.0
+2026-09,Technology,Equipment,Expense,260,265.9
+2026-09,Technology,Salaries,Expense,980,1002.2
+2026-09,People,Recruitment,Expense,210,72.0
+2026-09,People,Training,Expense,150,137.1
+2026-09,People,Salaries,Expense,420,417.7
+2026-09,Finance & Admin,Professional fees,Expense,300,287.3
+2026-09,Finance & Admin,Office & admin,Expense,340,338.2
+2026-09,Finance & Admin,Salaries,Expense,560,556.1
+2026-10,Sales,Store sales,Revenue,22802.6,22980.0
+2026-10,Sales,Online sales,Revenue,6732.2,7636.0
+2026-10,Sales,Wholesale,Revenue,4764.4,4682.9
+2026-10,Operations,Cost of goods sold,Expense,19207.6,19837.9
+2026-10,Operations,Logistics,Expense,1574.5,1808.9
+2026-10,Operations,Rent & utilities,Expense,2100,2189.9
+2026-10,Operations,Salaries,Expense,2600,2596.3
+2026-10,Marketing,Campaigns,Expense,900,897.7
+2026-10,Marketing,Agency fees,Expense,380,374.0
+2026-10,Marketing,Salaries,Expense,640,629.8
+2026-10,Technology,Software & cloud,Expense,520,612.2
+2026-10,Technology,Equipment,Expense,900,844.3
+2026-10,Technology,Salaries,Expense,980,1004.4
+2026-10,People,Recruitment,Expense,210,74.9
+2026-10,People,Training,Expense,150,131.1
+2026-10,People,Salaries,Expense,420,412.8
+2026-10,Finance & Admin,Professional fees,Expense,300,296.1
+2026-10,Finance & Admin,Office & admin,Expense,340,306.1
+2026-10,Finance & Admin,Salaries,Expense,560,558.5
+2026-11,Sales,Store sales,Revenue,24696.0,24826.4
+2026-11,Sales,Online sales,Revenue,7291.2,8658.4
+2026-11,Sales,Wholesale,Revenue,4816.0,4620.7
+2026-11,Operations,Cost of goods sold,Expense,20609.8,21674.1
+2026-11,Operations,Logistics,Expense,1705.2,1930.4
+2026-11,Operations,Rent & utilities,Expense,2100,2188.5
+2026-11,Operations,Salaries,Expense,2600,2591.9
+2026-11,Marketing,Campaigns,Expense,1800,1949.3
+2026-11,Marketing,Agency fees,Expense,380,378.9
+2026-11,Marketing,Salaries,Expense,640,647.5
+2026-11,Technology,Software & cloud,Expense,520,606.7
+2026-11,Technology,Equipment,Expense,260,246.8
+2026-11,Technology,Salaries,Expense,980,981.4
+2026-11,People,Recruitment,Expense,210,74.2
+2026-11,People,Training,Expense,150,129.6
+2026-11,People,Salaries,Expense,420,420.2
+2026-11,Finance & Admin,Professional fees,Expense,300,306.2
+2026-11,Finance & Admin,Office & admin,Expense,340,316.8
+2026-11,Finance & Admin,Salaries,Expense,560,564.4
+2026-12,Sales,Store sales,Revenue,27575.5,
+2026-12,Sales,Online sales,Revenue,8141.3,
+2026-12,Sales,Wholesale,Revenue,4867.6,
+2026-12,Operations,Cost of goods sold,Expense,22727.3,
+2026-12,Operations,Logistics,Expense,1904.0,
+2026-12,Operations,Rent & utilities,Expense,2100,
+2026-12,Operations,Salaries,Expense,2600,
+2026-12,Marketing,Campaigns,Expense,2600,
+2026-12,Marketing,Agency fees,Expense,380,
+2026-12,Marketing,Salaries,Expense,640,
+2026-12,Technology,Software & cloud,Expense,520,
+2026-12,Technology,Equipment,Expense,260,
+2026-12,Technology,Salaries,Expense,980,
+2026-12,People,Recruitment,Expense,210,
+2026-12,People,Training,Expense,150,
+2026-12,People,Salaries,Expense,420,
+2026-12,Finance & Admin,Professional fees,Expense,950,
+2026-12,Finance & Admin,Office & admin,Expense,340,
+2026-12,Finance & Admin,Salaries,Expense,560,
